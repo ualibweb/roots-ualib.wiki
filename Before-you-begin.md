@@ -1,5 +1,3 @@
-# Before you begin
-
 Before diving in to editing the theme, there are a few tools and concepts you need to be familiar with. Details and helpful tutorial/doc links are in each tool's section, lower on this page.
 
 1. Git
