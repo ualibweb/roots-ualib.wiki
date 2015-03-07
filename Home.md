@@ -13,4 +13,4 @@ Be aware, many of these tools do not have native GUIs and may require use of the
 
 ***
 
-[[◄ Home|0. Home]] `      ` [[Before you begin ►|1. Before you begin]]
+[[Before you begin ►|1. Before you begin]]
