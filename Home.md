@@ -11,4 +11,4 @@ Be aware, many of these tools do not have native GUIs and may require use of the
 * Linux: You already know what to do...
 
 
-[[◄ Home|Home]] `      ` [[Before you begin ►|Before you begin]]
+[[◄ Home|Home]] `      ` [[Before you begin ►|1. Before you begin]]
