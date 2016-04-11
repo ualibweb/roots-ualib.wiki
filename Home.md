@@ -40,6 +40,7 @@ The tools listed below are marked to indicate what aspects of contribution they 
 **Required for: styles, webapps**
   * Bower is a package manager for web developers. It allows you to easily update, install, and manage third-party dependencies. (i.e., instead of going to the Bootstrap website, downloading, unzipping the download, and then uploading you just use the command `bower install bootstrap`).
   * [Bower website](http://bower.io/)
+
 ***
 
 [[Quick Start ►|0. Quick Start]]
