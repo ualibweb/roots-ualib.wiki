@@ -4,6 +4,7 @@ During active development, it may be useful to exclude certain script or style a
 
 **Note:** All code changes are included in the local, dev, and live builds by default. You must explicitly define what is exclusive to a build by wrapping script/style additions with a unique comment syntax (see below).
 
+
 ## Supported environments
 
 Environment | description
@@ -11,6 +12,8 @@ Environment | description
 local | Included only for builds when using a local dev stack such as Bitnami or WAMP
 dev | Included only for the dev server build
 live | Included only for the live server build
+
+> The environment exclusive builds are made automatically with the `grunt dev` and `grunt live-build` tasks. `local` and `dev` environment builds are both generated with the `grunt dev` task.
 
 ## What can be environment exclusive
 
