@@ -27,7 +27,7 @@ PHP | :x: | :x: | :x:
 
 You must wrap environment exclude code in comments, which define which environment to test for.
 
-> Environment exclusive builds are done using the `grunt-preprocess` wrapper for the npm module `preprocess`. See the [preprocess github page](https://github.com/jsoverson/preprocess) for full details on accepted syntax.
+> Environment exclusive builds are done using the `grunt-preprocess` wrapper for the `preprocess` NodeJS module. See the [preprocess github page](https://github.com/jsoverson/preprocess) for full details on accepted syntax.
 
 ### Javascript and LESS
 
