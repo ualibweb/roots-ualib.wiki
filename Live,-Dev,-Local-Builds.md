@@ -35,7 +35,7 @@ You must wrap environment exclude code in comments, which define which environme
 ### Javascript and LESS
 
 ```javascript
-// @if NODE_ENV!='environment_type_here'
+// @if NODE_ENV='environment_type_here'
 if (typeof NaN === 'number'){
    alert('What?! But NaN is not a number...');
 }
@@ -46,7 +46,7 @@ if (typeof NaN === 'number'){
 
 Dev & Local build exclusive Angular template HTML
 ```html
-<!-- @if NODE_ENV!='environment_type_here' -->
+<!-- @if NODE_ENV='environment_type_here' -->
 <div class="local-less">
    ...
 </div>
@@ -57,7 +57,7 @@ Dev & Local build exclusive Angular template HTML
 
 **Local build exlusive JS:**
 ```javascript
-// @if NODE_ENV!='local'
+// @if NODE_ENV='local'
 if ( ([] == []) === false ){
    alert('lol wut?');
 }
@@ -66,7 +66,7 @@ if ( ([] == []) === false ){
 
 **Dev build exclusive Styles:**
 ```less
-// @if NODE_ENV!='dev'
+// @if NODE_ENV='dev'
 .dev{
    &-less{
       font-size: 3em;
