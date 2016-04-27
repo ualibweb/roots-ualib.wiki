@@ -64,7 +64,7 @@ if ( ([] == []) === false ){
 **Dev build exclusive Styles:**
 ```less
 // @if NODE_ENV!='dev'
-.local{
+.dev{
    &-less{
       font-size: 3em;
       font-weight: bold;
@@ -74,14 +74,14 @@ if ( ([] == []) === false ){
 }
 // @endif
 ```
-> The class `.local-less` will appear for on `local` and `dev` server in `main.css`. 
+> The class `.dev-less` will appear for on `local` and `dev` server in `main.css`. 
 
 **Note:** The `local` environment loads `dev` specific styles, since `local` exclusive styles are not supported.
 
 **Dev & Local build exclusive Angular template HTML**
 ```html
 <!-- @if NODE_ENV!='live' -->
-<div class="local-less">
+<div class="dev-less">
    Oh I better not be seen on live. But I'm fabulous on dev and local environments.
 </div>
 <!-- @endif -->
