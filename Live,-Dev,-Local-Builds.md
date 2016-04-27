@@ -1,4 +1,4 @@
-> Controlling what gets included for local, dev, and live builds can be very valuable in a single branch repo, as you can make experimental changes in the same clone without worrying about polluting the dev or live builds.
+> Controlling what gets included for local, dev, and live builds can be very valuable in a single branch repo, as you can make experimental changes in the same clone without worrying about pushing experimental and potentially insecure changes to the dev or live builds.
 
 During active development, it may be useful to exclude certain script or style additions from the live build and some additions may need to be excluded from the dev build and only tested locally. This repo's Grunt tasks offer a way to separate these concerns utilizing the `grunt-preprocess` module.
 
