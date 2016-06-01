@@ -32,7 +32,7 @@ You must wrap environment exclude code in comments, which define which environme
 
 > Environment exclusive builds are done using the `grunt-preprocess` wrapper for the `preprocess` NodeJS module. See the [preprocess github page](https://github.com/jsoverson/preprocess) for full details on accepted syntax.
 
-### Javascript and LESS
+### Javascript
 
 ```javascript
 // @if NODE_ENV='environment_type_here'
@@ -40,6 +40,17 @@ if (typeof NaN === 'number'){
    alert('What?! But NaN is not a number...');
 }
 // @endif
+```
+
+### LESS
+> Because single line comments are _silent_ in LESS, it is better to use block comment syntax
+
+```javascript
+/* @if NODE_ENV='environment_type_here' */
+if (typeof NaN === 'number'){
+   alert('What?! But NaN is not a number...');
+}
+/* @endif */
 ```
 
 ### Angular template HTML
@@ -66,7 +77,7 @@ if ( ([] == []) === false ){
 
 **Dev build exclusive Styles:**
 ```less
-// @if NODE_ENV='dev'
+/* @if NODE_ENV='dev' */
 .dev{
    &-less{
       font-size: 3em;
@@ -75,7 +86,7 @@ if ( ([] == []) === false ){
       background-color: rgba(255, 0, 128, 0.85);
    }
 }
-// @endif
+/* @endif */
 ```
 > The class `.dev-less` will appear for on `local` and `dev` server in `main.css`. 
 
