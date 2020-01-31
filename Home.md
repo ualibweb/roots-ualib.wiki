@@ -2,8 +2,8 @@ Please note, these docs are written for developers newer to these types of tools
 
 Be aware, many of these tools do not have native GUIs and may require use of the command prompt. If you are unfamiliar with your operating system's command prompt or terminal check out these resources before proceeding:
 
-* OS X: [http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line]
-* Windows: [http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window]
+* OS X: [Introduction to the macOS command line](http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line)
+* Windows: [Open a command prompt window](http://windows.microsoft.com/en-us/windows-vista/open-a-command-prompt-window)
 * Linux: You already know what to do...
 
 ## Development Tools
@@ -17,6 +17,7 @@ The tools listed below are marked to indicate what aspects of contribution they 
   * Git versioning allows us to track changes in an organized manner.
   * Although Git _can_ get complex, we are using in a very simple, straight forward way. [Link to workflow docs]
   * [Git website](http://git-scm.com/)
+  * If you are not comfortable with command line git, use [GitHub desktop](https://desktop.github.com/)
 
 ### LESS
 **Required for: styles**
@@ -29,6 +30,7 @@ The tools listed below are marked to indicate what aspects of contribution they 
 **Required for: styles, webapps**
   * Think of Node.js like the "Java" for web development tools. You don't have to know how to use Node.js directly, but you do need it installed on your computer to run the tools that automate some of the tasks required to test and release updates to the theme.
   * [Node website](https://nodejs.org/)
+  * The easiest way to install node on both mac and PC is to go to the node website (above) and download/install the LTS version using your computer's GUI (not command line)
 
 ### Grunt.js
 **Required for: styles, webapps**
