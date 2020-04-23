@@ -1,14 +1,13 @@
-_I'm not a huge fan of the title of this page, but how else do you describe various odds and ends of editing things on the website?_
 
-## [Research Consultation Form](https://www.lib.ua.edu/using-the-library/library-instruction/request-a-research-consultation/)
+## Research Consultation Form
 
-This [form](https://www.lib.ua.edu/using-the-library/library-instruction/request-a-research-consultation/) should be sent to the Head of GIS/Director of Branch Library Services. To edit who that form goes to, you'll need to change the value of this hidden input field:
+The [Research Consultation Form](https://www.lib.ua.edu/using-the-library/library-instruction/request-a-research-consultation/) should be sent to the Head of GIS/Director of Branch Library Services. To edit who that form goes to, you'll need to change the value of this hidden input field by editing the HTML in the WP admin for the page:
 
 ```
 <!-- Mandatory fields--><br /><input type=“hidden” name=“emailIDs” value=“[CHANGE_THIS_EMAIL]” />
 ```
 
-Depending on who the form currently goes to, this value might be one or more email "IDs" separated by a comma. Using Caryl and Steven as an example it would look like this:
+Depending on who the form currently goes to, this value might be one or more email "IDs" separated by a comma. Using Steven and Caryl as an example it would look like this:
 
 ```
 value="steven.j.turner,cewyatt"
