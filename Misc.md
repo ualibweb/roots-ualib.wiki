@@ -17,8 +17,4 @@ The email address is tied to the staff directory database, so double check the [
 
 ## Updating Bento/OneSearch Databases results
 
-The database results in the bento search are populated by a special database. The process of updating the database to match the A-Z List from Springshare is a bit of process (hoping to automate this soon).
-
-1. There's a cron job that runs Mon-Fri on the dev server. It fires a script that queries Springshare's A-Z API and updates the dev database to match any changes made.
-1. Periodically, someone has to dump that dev database sql and import it to the prod database. 
-1. See Box notes for additional details on this process.
+The database results in the bento search are populated by a special database. The process of updating the database to match the A-Z List from Springshare has been automated, but if you need details on what's happening, please see the **Updating Databases in OneSearch** section of the Box docs.
